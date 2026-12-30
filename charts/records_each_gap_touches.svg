@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <title id="t">How many Camden planning records each gap touches</title>
+  <desc id="d">Horizontal bar chart of counts from Camden's published planning applications data. Withdrawals recorded as decisions: 6,186. Applications with an appeal status and no result field: 2,072. Listed building follow-ups, scope unclear: 1,561. Emergency tree notices, scope unclear: 1,220. Other permitted development records of a kind Table 1 does not name: 845. Decisions part granted and part refused: 240. Decided as prior approval not required: 58.</desc>
+  <rect width="900" height="400" fill="#ffffff"/>
+
+  <text x="24" y="34" font-size="19" font-weight="600" fill="#191919">How many Camden records each gap touches</text>
+  <text x="24" y="58" font-size="13" fill="#666666">Applications in Camden's published data, out of 83,417. One council, not a national picture.</text>
+
+  <!-- row labels -->
+  <g font-size="14" fill="#191919" text-anchor="end">
+    <text x="408" y="105">Withdrawals recorded as decisions (Q4)</text>
+    <text x="408" y="143">Appeal status, no result field (Q4)</text>
+    <text x="408" y="181">Listed building follow-ups, scope unclear (Q2)</text>
+    <text x="408" y="219">Emergency tree notices, scope unclear (Q2)</text>
+    <text x="408" y="257">Other permitted development, kind not named (Q2)</text>
+    <text x="408" y="295">Decisions part granted, part refused (Q5)</text>
+    <text x="408" y="333">Decided as "prior approval not required" (Q5)</text>
+  </g>
+
+  <!-- bars: 380 px = 6,186 records; square at the baseline, rounded at the data end -->
+  <g fill="#257de0">
+    <path d="M420,90 H796 Q800,90 800,94 V106 Q800,110 796,110 H420 Z"/>
+    <path d="M420,128 H543.3 Q547.3,128 547.3,132 V144 Q547.3,148 543.3,148 H420 Z"/>
+    <path d="M420,166 H511.9 Q515.9,166 515.9,170 V182 Q515.9,186 511.9,186 H420 Z"/>
+    <path d="M420,204 H490.9 Q494.9,204 494.9,208 V220 Q494.9,224 490.9,224 H420 Z"/>
+    <path d="M420,242 H467.9 Q471.9,242 471.9,246 V258 Q471.9,262 467.9,262 H420 Z"/>
+    <path d="M420,280 H430.7 Q434.7,280 434.7,284 V296 Q434.7,300 430.7,300 H420 Z"/>
+    <path d="M420,318 H421.8 Q423.6,318 423.6,319.8 V336.2 Q423.6,338 421.8,338 H420 Z"/>
+  </g>
+
+  <!-- baseline -->
+  <line x1="420" y1="80" x2="420" y2="348" stroke="#c2c2c2" stroke-width="1"/>
+
+  <!-- values at the bar tips -->
+  <g font-size="14" font-weight="600" fill="#191919">
+    <text x="808" y="105">6,186</text>
+    <text x="555.3" y="143">2,072</text>
+    <text x="523.9" y="181">1,561</text>
+    <text x="502.9" y="219">1,220</text>
+    <text x="479.9" y="257">845</text>
+    <text x="442.7" y="295">240</text>
+    <text x="431.6" y="333">58</text>
+  </g>
+
+  <text x="24" y="380" font-size="12" fill="#666666">Source: London Borough of Camden, "Planning Applications" (dataset 2eiu-s2cw), as updated 15 December 2026. Q = consultation question.</text>
+</svg>
