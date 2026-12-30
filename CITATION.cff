@@ -1,6 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below, and credit the London Borough of Camden as the source of the data."
 title: "Does the planning application data standard fit real records? Evidence from Camden's open data"
+url: "https://github.com/ask4ebuka/planning-data-standard-camden-evidence"
+version: "1.0"
 type: dataset
 authors:
   - given-names: Onyebuchi
