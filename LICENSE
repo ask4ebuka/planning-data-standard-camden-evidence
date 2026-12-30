@@ -1,0 +1,55 @@
+LICENCE FOR THIS PROJECT
+
+This project holds two kinds of material, under two licences.
+
+
+1. THE AUTHOR'S OWN WORK: Creative Commons Attribution 4.0 International
+
+Copyright (c) 2026 Onyebuchi Emenike
+
+This covers the written answers, the README and other documentation, the
+charts, the label-matching table, and the selection and arrangement of the
+record lists.
+
+This work is licensed under the Creative Commons Attribution 4.0
+International Licence (CC BY 4.0).
+
+You may copy, share and adapt it, for any purpose, including commercially,
+as long as you give appropriate credit, link to the licence, and say if you
+made changes.
+
+Summary of the licence:  https://creativecommons.org/licenses/by/4.0/
+Full legal text:         https://creativecommons.org/licenses/by/4.0/legalcode
+
+A suggested credit is in CITATION.cff.
+
+
+2. THE SOURCE DATA IN THE RECORD LISTS: Open Government Licence v3.0
+
+The values in the record lists in the "evidence" folder (application
+numbers, application types, dates, decision types, decision levels, system
+statuses and register links) come from the London Borough of Camden's
+"Planning Applications" dataset (dataset 2eiu-s2cw, Camden Open Data).
+
+That data is licensed by Camden under the Open Government Licence v3.0:
+https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+
+If you reuse the record lists, credit Camden under the Open Government
+Licence and keep the Ordnance Survey line, which Camden requires:
+
+    Contains public sector information licensed under the Open Government
+    Licence v3.0.
+
+    Contains OS data (c) Crown copyright and database right 2026
+
+
+3. WHAT IS NOT COVERED
+
+The Open Government Licence does not cover personal data. The record lists
+were made without names, addresses or descriptions for that reason.
+
+The consultation and the draft specification published by the Ministry of
+Housing, Communities and Local Government are quoted only briefly and are
+not part of this project. See CREDITS.md for where to find them.
+
+Nothing in this file is legal advice.

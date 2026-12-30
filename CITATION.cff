@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below, and credit the London Borough of Camden as the source of the data."
+title: "Does the planning application data standard fit real records? Evidence from Camden's open data"
+type: dataset
+authors:
+  - given-names: Onyebuchi
+    family-names: Emenike
+date-released: "2026-12-30"
+license:
+  - CC-BY-4.0
+  - OGL-UK-3.0
+abstract: >-
+  Four answers to the MHCLG consultation "Data standard for planning
+  applications" (questions 2, 4, 5 and 7), each tested against the London
+  Borough of Camden's open planning applications data as updated on
+  15 December 2026. Published with the record lists behind the main figures,
+  as references only: application number, type, decision, dates and
+  register link. One council's published data, not a national picture.
+keywords:
+  - planning applications
+  - data standards
+  - open data
+  - data quality
+  - consultation response
+  - London Borough of Camden
+references:
+  - type: data
+    title: "Planning Applications (dataset 2eiu-s2cw)"
+    authors:
+      - name: "London Borough of Camden"
+    url: "https://opendata.camden.gov.uk/resource/2eiu-s2cw.json"
+    license: OGL-UK-3.0
+    notes: "Data as updated 15 December 2026, downloaded the same day."
